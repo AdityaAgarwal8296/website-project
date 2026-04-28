@@ -1,0 +1,249 @@
+:root {
+  --pink: #ff99c8;
+  --gold: #ffd166;
+  --mint: #caffbf;
+  --sky: #9bf6ff;
+  --blue: #5e60ce;
+  --ink: #2b2d42;
+  --paper: #fffef7;
+  --shadow: rgba(43, 45, 66, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Comic Sans MS", sans-serif;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(255, 255, 255, 0.85) 0 4%, transparent 5%),
+    radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.7) 0 5%, transparent 6%),
+    linear-gradient(180deg, #ffafcc 0%, #a2d2ff 45%, #fdffb6 100%);
+}
+
+.shell {
+  width: min(1120px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.banner,
+.sub-banner,
+.panel {
+  background: rgba(255, 254, 247, 0.92);
+  border: 4px solid #fff;
+  border-radius: 30px;
+  box-shadow: 0 18px 40px var(--shadow);
+}
+
+.banner,
+.sub-banner {
+  padding: 22px;
+}
+
+.banner {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.nav a,
+.action,
+button {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  border-radius: 999px;
+  border: 0;
+}
+
+.nav a {
+  padding: 10px 16px;
+  background: white;
+  box-shadow: 0 8px 0 #e5d9ff;
+}
+
+h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(2.1rem, 4vw, 3.8rem);
+  line-height: 1.06;
+}
+
+.tag {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.name-box,
+.panel {
+  padding: 22px;
+}
+
+.name-box {
+  background: linear-gradient(180deg, #fff 0%, #fdf0ff 100%);
+  border: 4px dashed var(--pink);
+  border-radius: 24px;
+}
+
+label {
+  display: block;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  border: 3px solid #f7cad0;
+  border-radius: 18px;
+  padding: 14px 16px;
+  font-size: 1rem;
+}
+
+button,
+.action {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 18px;
+  background: var(--gold);
+  box-shadow: 0 8px 0 #f4a261;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.soft,
+.action.alt {
+  background: var(--sky);
+  box-shadow: 0 8px 0 #48cae4;
+}
+
+button:hover,
+.action:hover,
+.nav a:hover {
+  transform: translateY(-2px);
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.big-grid {
+  grid-template-columns: 2fr 1fr;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.scoreboard div {
+  background: #fff4d6;
+  border-radius: 20px;
+  padding: 14px;
+  text-align: center;
+}
+
+.scoreboard span {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.choice-button {
+  min-height: 80px;
+  font-size: 1.1rem;
+}
+
+.battle-text {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #f1ffef;
+  border: 3px dashed var(--mint);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+.ranking-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.ranking-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.ranking-row,
+.blank-state {
+  display: grid;
+  grid-template-columns: 80px 1fr 120px 100px;
+  gap: 12px;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  padding: 14px 16px;
+  border: 3px dashed #ffd6a5;
+}
+
+.blank-state {
+  grid-template-columns: 1fr;
+  text-align: center;
+  line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+  .banner,
+  .big-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scoreboard,
+  .choices {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ranking-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

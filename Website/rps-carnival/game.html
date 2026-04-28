@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPS Carnival Game</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="game">
+  <div class="shell">
+    <header class="sub-banner">
+      <nav class="nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">RPS Game</a>
+        <a href="./ranking.html">Score Ranking</a>
+        <a href="../guess-land/game.html" target="_blank" rel="noreferrer">Open Guess Game</a>
+      </nav>
+      <h1>Rock Paper Scissors Game</h1>
+      <p>Pick your move. The computer picks one too.</p>
+    </header>
+    <main class="panel-grid big-grid">
+      <section class="panel game-panel">
+        <div class="scoreboard">
+          <div><span>Player</span><strong id="rpsPlayerLabel">Sir Scissors</strong></div>
+          <div><span>Score</span><strong id="rpsScore">0</strong></div>
+          <div><span>Wins</span><strong id="rpsWins">0</strong></div>
+          <div><span>Streak</span><strong id="rpsStreak">0</strong></div>
+        </div>
+        <div class="choices">
+          <button class="choice-button" data-choice="rock" type="button">Rock</button>
+          <button class="choice-button" data-choice="paper" type="button">Paper</button>
+          <button class="choice-button" data-choice="scissors" type="button">Scissors</button>
+        </div>
+        <p id="rpsBattleText" class="battle-text">The arena is quiet. Pick a move.</p>
+        <div class="controls">
+          <button id="saveRpsScoreButton" type="button">Save Score</button>
+          <button id="resetRpsGameButton" type="button" class="soft">Reset Round</button>
+        </div>
+      </section>
+      <aside class="panel">
+        <h2>Carnival wisdom</h2>
+        <ul>
+          <li>Paper is the darkhorse nobody expected.</li>
+          <li>Winning streaks add bonus points, so ride the win train.</li>
+          <li>Save your score whenever you feel like it.</li>
+        </ul>
+        <a class="action alt" href="./ranking.html">Open Score Ranking</a>
+      </aside>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess Land Ranking</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="ranking">
+  <div class="page-shell">
+    <header class="sub-hero">
+      <nav class="top-nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">Number Game</a>
+        <a href="./ranking.html">Ranking</a>
+        <a href="../rps-carnival/ranking.html" target="_blank" rel="noreferrer">Open RPS Ranking</a>
+      </nav>
+      <h1>Guess Land Ranking Board</h1>
+      <p>The top number rankers live here.</p>
+    </header>
+    <main class="content-grid">
+      <section class="card leaderboard-card">
+        <div class="leaderboard-heading">
+          <h2>Top Guessers</h2>
+          <button id="clearGuessRanking" type="button" class="secondary">Clear Ranking</button>
+        </div>
+        <div id="guessRankingList" class="leaderboard-list"></div>
+      </section>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

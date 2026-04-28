@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPS Carnival Ranking</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="ranking">
+  <div class="shell">
+    <header class="sub-banner">
+      <nav class="nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">RPS Game</a>
+        <a href="./ranking.html">Score Ranking</a>
+        <a href="../guess-land/ranking.html" target="_blank" rel="noreferrer">Open Guess Ranking</a>
+      </nav>
+      <h1>RPS Score Ranking</h1>
+      <p>Here stand the proud fighters, with way too much confidence.</p>
+    </header>
+    <main class="panel-grid">
+      <section class="panel">
+        <div class="ranking-head">
+          <h2>Top Carnival Scores</h2>
+          <button id="clearRpsRankingButton" type="button" class="soft">Clear Ranking</button>
+        </div>
+        <div id="rpsRankingList" class="ranking-list"></div>
+      </section>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

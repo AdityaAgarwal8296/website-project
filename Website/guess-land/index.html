@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess Land Home</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="top-nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">Number Game</a>
+        <a href="./ranking.html">Ranking</a>
+        <a href="../rps-carnival/index.html" target="_blank" rel="noreferrer">Open RPS Carnival</a>
+      </nav>
+      <div class="hero-copy">
+        <p class="eyebrow">Welcome to Guess Land</p>
+        <h1>Catch the sneaky number before it runs away.</h1>
+        <p class="hero-text">This place is powered by clouds, stars, and one very mysterious number hiding between 1 and 50.</p>
+      </div>
+      <div class="hero-card">
+        <label for="playerName">Pick your player name</label>
+        <input id="playerName" type="text" maxlength="18" placeholder="Captain Cupcake">
+        <button id="saveNameButton" type="button">Save my name</button>
+        <p id="savedNameMessage" class="mini-note">Your browser will remember this name for the leaderboard.</p>
+      </div>
+    </header>
+    <main class="content-grid">
+      <section class="card feature-card">
+        <h2>What happens here?</h2>
+        <p>You guess a number, the game nudges you higher or lower, and the fewer tries you use, the more bragging points you earn.</p>
+        <a class="button-link" href="./game.html">Start Guessing</a>
+      </section>
+      <section class="card feature-card">
+        <h2>Hall of heroic guessers</h2>
+        <p>The leaderboard stores top scores on this browser, so your best rounds can keep flexing even after a snack break.</p>
+        <a class="button-link alt" href="./ranking.html">See Ranking</a>
+      </section>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

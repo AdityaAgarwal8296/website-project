@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPS Carnival Home</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="home">
+  <div class="shell">
+    <header class="banner">
+      <nav class="nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">RPS Game</a>
+        <a href="./ranking.html">Score Ranking</a>
+        <a href="../guess-land/index.html" target="_blank" rel="noreferrer">Open Guess Land</a>
+      </nav>
+      <section class="banner-copy">
+        <p class="tag">Welcome to RPS Carnival</p>
+        <h1>Rock. Paper. Scissors.</h1>
+        <p>Challenge a dramatic opponent and climb the ranking wall with wins, streaks, and a insane amount of confidence.</p>
+      </section>
+      <section class="name-box">
+        <label for="rpsPlayerName">Carnival champion name</label>
+        <input id="rpsPlayerName" type="text" maxlength="18" placeholder="Sir Scissors">
+        <button id="saveRpsNameButton" type="button">Save my name</button>
+        <p id="savedRpsNameMessage">Your browser will remember this name for score saves.</p>
+      </section>
+    </header>
+    <main class="panel-grid">
+      <section class="panel">
+        <h2>How scoring works</h2>
+        <p>Wins give 15 points, ties give 5, and each win streak adds bonus points. Once you like your total, save it to the ranking page.</p>
+        <a class="action" href="./game.html">Enter the Arena</a>
+      </section>
+      <section class="panel">
+        <h2>See the score giants</h2>
+        <p>The ranking page keeps the best carnival performers on this browser so the bragging rights stay warm.</p>
+        <a class="action alt" href="./ranking.html">Visit Ranking</a>
+      </section>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

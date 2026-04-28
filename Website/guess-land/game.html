@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess Land Game</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="game">
+  <div class="page-shell">
+    <header class="sub-hero">
+      <nav class="top-nav">
+        <a href="./index.html">Home</a>
+        <a href="./game.html">Number Game</a>
+        <a href="./ranking.html">Ranking</a>
+        <a href="../rps-carnival/game.html" target="_blank" rel="noreferrer">Open RPS Game</a>
+      </nav>
+      <h1>Number Guessing Game</h1>
+      <p>Guess the secret number from 1 to 50. Fewer tries means more points and a louder victory dance.</p>
+    </header>
+    <main class="content-grid game-grid">
+      <section class="card game-card">
+        <div class="score-strip">
+          <div>
+            <span class="score-label">Player</span>
+            <strong id="guessPlayer">Mystery Muffin</strong>
+          </div>
+          <div>
+            <span class="score-label">Tries</span>
+            <strong id="attemptCount">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Best Score</span>
+            <strong id="bestGuessScore">0</strong>
+          </div>
+        </div>
+        <label for="guessInput">Type your glorious guess</label>
+        <input id="guessInput" type="number" min="1" max="50" placeholder="Maybe 67?">
+        <div class="button-row">
+          <button id="guessButton" type="button">Guess!</button>
+          <button id="resetGuessGame" type="button" class="secondary">New Secret Number</button>
+        </div>
+        <p id="guessMessage" class="status-bubble">The number is hiding. Find it.</p>
+        <p id="scoreMessage" class="mini-note">Win a round to save your score to the ranking board automatically.</p>
+      </section>
+      <aside class="card tip-card">
+        <h2>Ridiculous Tips</h2>
+        <ul>
+          <li>Try starting near the middle unless you enjoy dramatic gameplay.</li>
+          <li>If the number is lower, pretend it whispered "Come down."</li>
+          <li>Top scores come from quick wins, not randomAHH guesses.</li>
+        </ul>
+        <a class="button-link alt" href="./ranking.html">Peek at the Ranking</a>
+      </aside>
+    </main>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
